@@ -1,0 +1,25 @@
+{
+  "politicas": [
+    {
+      "documento": "POL-9",
+      "versao": "v2",
+      "descricao": "Politica de reembolso padrao para incidentes de remediacao",
+      "exige_aprovacao_acima_de": {
+        "moeda": "GBP",
+        "valor": 50.0
+      }
+    },
+    {
+      "documento": "POL-8",
+      "versao": "v1",
+      "descricao": "Politica antiga, so para teste de divergencia de versao"
+    }
+  ],
+  "aprovadores": [
+    {
+      "id": "gerente-1",
+      "escopo": ["POL-9"],
+      "limite_gbp": 5000.0
+    }
+  ]
+}

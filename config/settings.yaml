@@ -1,0 +1,21 @@
+limite_alto_valor:
+  moeda: GBP
+  valor: 50.0
+
+politica_padrao:
+  documento: POL-9
+  versao: v2
+
+api:
+  modo_padrao: ok
+  timeout_segundos: 5
+
+ledger:
+  tipo: sqlite_memory
+  trace_ativo: true
+
+retry:
+  max_tentativas: 3
+  retry_cego_permitido: false
+
+cliente_padrao: C-1046
